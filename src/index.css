@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", "Noto Serif", serif;
+}
+
+/* Ensure Nastaliq has comfortable spacing */
+.font-urdu {
+  font-family: "Noto Nastaliq Urdu", "Noto Serif", serif;
+  line-height: 2.3 !important;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "AI Voice Book Reader",
+  "description": "A mobile-first e-reader and audiobook player that processes TXT and EPUB/PDF books and reads them aloud with voice controls and AI summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
